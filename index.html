@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cavite State University</title>
+  <meta name="description" content="Cavite State University: the premier university in historic Cavite. Truth, Integrity, Excellence, Service.">
+
+  <!-- Fonts: Anton (big hero word), Fraunces (serif headings), Manrope (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. NAVIGATION BAR
+       ========================================================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <!-- Logo: replace the text mark with <img src="images/cvsu-logo.png"> if you have the official logo -->
+      <a href="#home" class="nav__logo" aria-label="Cavite State University home">
+        <span class="nav__seal">
+          <img src="images/CvSU_Logo.png" alt="CvSU" width="48" height="48">
+        </span>
+        <span class="nav__name">Cavite State<br>University</span>
+      </a>
+
+      <!-- Menu links -->
+      <nav class="nav__menu" id="navMenu" aria-label="Main menu">
+        <a href="#heritage" class="nav__link">About</a>
+        <a href="#colleges" class="nav__link">Colleges</a>
+        <a href="#campuses" class="nav__link">Campuses</a>
+        <a href="#tour" class="nav__link">Virtual Tour</a>
+        <a href="#news" class="nav__link">News</a>
+        <a href="#admission" class="btn btn--outline nav__cta">Apply Now</a>
+      </nav>
+
+      <!-- Hamburger button (mobile only) -->
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- =========================================================
+         2. HERO SECTION (dawn over the Cavite highlands)
+         Each .layer moves at its own speed (data-speed) when you scroll,
+         and follows the mouse a little (data-depth).
+         ========================================================= -->
+    <section class="hero scene" id="home">
+
+      <!-- Layer: sun -->
+      <div class="layer sun" data-speed="0.6" data-depth="8"></div>
+
+      <!-- Layer: clouds -->
+      <svg class="layer clouds" data-speed="0.55" data-depth="14" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g class="cloud cloud--a" fill="#FFFFFF">
+          <ellipse cx="300" cy="200" rx="90" ry="26"/>
+          <ellipse cx="350" cy="182" rx="56" ry="34"/>
+          <ellipse cx="270" cy="190" rx="40" ry="24"/>
+        </g>
+        <g class="cloud cloud--b" fill="#FFFFFF" opacity="0.85">
+          <ellipse cx="1050" cy="150" rx="110" ry="28"/>
+          <ellipse cx="1110" cy="128" rx="60" ry="36"/>
+          <ellipse cx="1010" cy="138" rx="46" ry="26"/>
+        </g>
+      </svg>
+
+      <!-- Layer: far mountains (the narrow peak is Mt. Pico de Loro, the "parrot's beak") -->
+      <svg class="layer" data-speed="0.45" data-depth="10" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#CFE7B8" d="M0 620 C120 560 220 540 320 560 C420 580 470 520 540 470 L560 430 L572 380 L590 372 L600 430 C640 470 700 500 780 520 C900 545 980 500 1080 470 C1180 440 1280 480 1440 520 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <!-- Layer: middle hills -->
+      <svg class="layer" data-speed="0.32" data-depth="18" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#B5DD8B" d="M0 700 C200 640 380 660 560 690 C760 720 900 640 1100 620 C1240 606 1360 640 1440 650 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <!-- Layer: hill with the university building -->
+      <svg class="layer" data-speed="0.2" data-depth="26" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <!-- Building -->
+        <g transform="translate(1040 575)">
+          <line x1="80" y1="-8" x2="80" y2="-70" stroke="#1D3F33" stroke-width="3"/>
+          <rect x="82" y="-70" width="34" height="20" fill="#F8D74F"/>
+          <rect x="82" y="-60" width="34" height="10" fill="#3F7D4A"/>
+          <polygon points="0,24 80,-8 160,24" fill="#2F5E45"/>
+          <rect x="8" y="22" width="144" height="56" fill="#3F7D4A"/>
+          <g fill="#E3F2CC">
+            <rect x="18" y="30" width="8" height="44"/><rect x="42" y="30" width="8" height="44"/>
+            <rect x="66" y="30" width="8" height="44"/><rect x="90" y="30" width="8" height="44"/>
+            <rect x="114" y="30" width="8" height="44"/><rect x="134" y="30" width="8" height="44"/>
+          </g>
+        </g>
+        <!-- Hill (drawn after the building so it hides the base) -->
+        <path fill="#8CC865" d="M0 780 C240 740 520 760 760 740 C900 728 980 650 1120 640 C1260 630 1360 680 1440 700 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <!-- Layer: front hills with trees -->
+      <svg class="layer" data-speed="0.1" data-depth="34" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#5FA85A" d="M0 830 C180 790 360 800 520 820 C700 845 860 800 1040 790 C1220 780 1340 810 1440 820 L1440 900 L0 900 Z"/>
+        <g fill="#3F7D4A">
+          <rect x="176" y="770" width="8" height="30"/><circle cx="180" cy="752" r="26"/><circle cx="164" cy="766" r="18"/><circle cx="198" cy="766" r="18"/>
+          <rect x="1296" y="760" width="8" height="30"/><circle cx="1300" cy="740" r="28"/><circle cx="1282" cy="756" r="20"/><circle cx="1320" cy="756" r="20"/>
+          <rect x="1366" y="778" width="6" height="24"/><circle cx="1369" cy="764" r="18"/>
+        </g>
+      </svg>
+
+      <!-- Layer: foreground grass and flowers (frames the bottom corners) -->
+      <svg class="layer" data-speed="0" data-depth="44" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g id="grassTuft" fill="#1D3F33">
+          <path d="M0 900 L0 800 Q40 830 60 740 Q72 820 92 845 Q112 760 160 705 Q132 805 142 858 Q176 795 226 780 Q190 848 214 900 Z"/>
+          <circle cx="96" cy="760" r="7" fill="#F8D74F"/>
+          <circle cx="150" cy="722" r="6" fill="#F8D74F"/>
+        </g>
+        <use href="#grassTuft" transform="translate(1440 0) scale(-1 1)"/>
+      </svg>
+
+      <!-- Flying birds -->
+      <div class="birds" aria-hidden="true">
+        <span class="bird"></span><span class="bird"></span><span class="bird"></span>
+      </div>
+
+      <!-- Hero text -->
+      <div class="hero__content container">
+        <p class="eyebrow reveal">
+          <span class="eyebrow__bars"></span>
+          Journey to the premier university in historic Cavite
+        </p>
+        <h1 class="hero__title reveal">KABSU</h1>
+        <p class="hero__text reveal">
+          From a small intermediate school in Indang founded in 1906 to a state university of
+          twelve campuses, Cavite State University has shaped generations of Kabsuhenyos.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#heritage" class="btn btn--light">Start the journey <span aria-hidden="true">&#9656;</span></a>
+          <a href="#tour" class="link-line">Tour</a>
+        </div>
+      </div>
+
+      <!-- Scroll hint -->
+      <a href="#heritage" class="scroll-hint" aria-label="Scroll down">
+        <span>Scroll</span><i></i>
+      </a>
+    </section>
+
+
+    <!-- =========================================================
+         3. CHAPTER 01 — HERITAGE (history timeline)
+         Golden afternoon scene with an acacia tree and the 1906 schoolhouse
+         ========================================================= -->
+    <section class="chapter chapter--heritage scene" id="heritage">
+
+      <div class="layer sun sun--low" data-speed="0.5"></div>
+
+      <svg class="layer" data-speed="0.35" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#D6E9A6" d="M0 690 C220 640 420 660 640 680 C860 700 1060 640 1260 640 C1340 640 1400 650 1440 660 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <svg class="layer" data-speed="0.15" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <!-- Schoolhouse -->
+        <g transform="translate(880 700)">
+          <polygon points="-10,0 70,-46 150,0" fill="#2F5E45"/>
+          <rect x="0" y="0" width="140" height="62" fill="#FFFBEA"/>
+          <rect x="58" y="22" width="24" height="40" fill="#3F7D4A"/>
+          <rect x="16" y="16" width="22" height="18" fill="#B5DD8B"/>
+          <rect x="102" y="16" width="22" height="18" fill="#B5DD8B"/>
+        </g>
+        <!-- Acacia tree -->
+        <path fill="#2F5E45" d="M1150 800 C1150 720 1140 640 1110 590 L1124 586 C1150 620 1162 660 1166 690 C1180 640 1210 600 1250 570 L1260 580 C1220 620 1190 680 1182 800 Z"/>
+        <g fill="#2F5E45">
+          <ellipse cx="1060" cy="560" rx="160" ry="44"/>
+          <ellipse cx="1190" cy="530" rx="200" ry="56"/>
+          <ellipse cx="1320" cy="566" rx="140" ry="40"/>
+        </g>
+        <path fill="#8CC865" d="M0 780 C260 750 520 760 780 770 C1000 778 1200 760 1440 750 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <svg class="layer" data-speed="0" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#5FA85A" d="M0 860 C300 830 620 850 900 845 C1140 840 1300 830 1440 836 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <div class="chapter__content container">
+        <p class="chapter__label reveal"><span>01</span> Heritage</p>
+        <h2 class="chapter__title reveal">Rooted since 1906</h2>
+        <p class="chapter__text reveal">
+          The university began as Indang Intermediate School, whose first teachers were
+          American Thomasites. Over a century of name changes later, it now spans twelve
+          campuses across the province.
+        </p>
+
+        <!-- Timeline (edit or add <li> items freely) -->
+        <ol class="timeline reveal">
+          <li><b>1906</b> Indang Intermediate School</li>
+          <li><b>1918</b> Indang Farm School</li>
+          <li><b>1927</b> Indang Rural High School</li>
+          <li><b>1958</b> Don Severino National Agriculture School</li>
+          <li><b>1964</b> Don Severino Agricultural College (RA 3917)</li>
+          <li><b>1998</b> Cavite State University (RA 8468)</li>
+          <li><b>2001</b> Naic and Rosario colleges integrated</li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         4. CHAPTER 02 — PURPOSE (vision, mission, core values)
+         Coffee field scene: CvSU is the national R&D center for coffee
+         ========================================================= -->
+    <section class="chapter chapter--purpose scene" id="purpose">
+
+      <svg class="layer" data-speed="0.4" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#D4ECBC" d="M0 600 C240 560 480 580 720 600 C960 620 1200 570 1440 580 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <!-- Rows of coffee shrubs (uses an SVG pattern of little round bushes) -->
+      <svg class="layer" data-speed="0.2" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <pattern id="shrubs" width="38" height="26" patternUnits="userSpaceOnUse">
+            <circle cx="19" cy="14" r="11" fill="#5FA85A"/>
+          </pattern>
+        </defs>
+        <path fill="#A6D47E" d="M0 680 C300 650 600 670 900 680 C1150 688 1300 670 1440 668 L1440 900 L0 900 Z"/>
+        <path fill="url(#shrubs)" d="M0 690 C300 660 600 680 900 690 C1150 698 1300 680 1440 678 L1440 720 C1300 722 1150 740 900 732 C600 722 300 702 0 732 Z"/>
+        <path fill="#8CC865" d="M0 760 C300 735 600 750 900 760 C1150 768 1300 752 1440 750 L1440 900 L0 900 Z"/>
+        <path fill="url(#shrubs)" d="M0 770 C300 745 600 760 900 770 C1150 778 1300 762 1440 760 L1440 806 C1300 808 1150 824 900 816 C600 806 300 792 0 816 Z"/>
+      </svg>
+
+      <!-- Foreground coffee branch with yellow coffee cherries -->
+      <svg class="layer layer--branch" data-speed="0" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <path fill="#3F7D4A" d="M0 850 C400 830 800 845 1440 830 L1440 900 L0 900 Z"/>
+        <path d="M1440 420 C1360 470 1300 560 1250 700" stroke="#2F5E45" stroke-width="8" fill="none"/>
+        <g fill="#2F5E45">
+          <ellipse cx="1360" cy="440" rx="60" ry="22" transform="rotate(-25 1360 440)"/>
+          <ellipse cx="1300" cy="520" rx="64" ry="22" transform="rotate(30 1300 520)"/>
+          <ellipse cx="1350" cy="560" rx="58" ry="20" transform="rotate(-35 1350 560)"/>
+          <ellipse cx="1250" cy="620" rx="60" ry="20" transform="rotate(40 1250 620)"/>
+        </g>
+        <g fill="#F8D74F" stroke="#E3B023" stroke-width="3">
+          <circle cx="1328" cy="488" r="11"/><circle cx="1342" cy="500" r="10"/><circle cx="1320" cy="506" r="9"/>
+          <circle cx="1282" cy="590" r="11"/><circle cx="1296" cy="602" r="10"/>
+        </g>
+      </svg>
+
+      <div class="chapter__content container">
+        <p class="chapter__label reveal"><span>02</span> Purpose</p>
+        <h2 class="chapter__title reveal">What we stand for</h2>
+
+        <blockquote class="vision reveal">
+          The premier university in historic Cavite globally recognized for excellence in
+          character development, academics, research, innovation and sustainable community engagement.
+        </blockquote>
+
+        <p class="chapter__text reveal">
+          <strong>Mission.</strong> Cavite State University shall provide excellent, equitable and
+          relevant educational opportunities in the arts, sciences and technology through quality
+          instruction and responsive research and development activities. It shall produce
+          professional, skilled and morally upright individuals for global competitiveness.
+        </p>
+
+        <!-- Core values -->
+        <ul class="values reveal">
+          <li>Truth</li><li>Integrity</li><li>Excellence</li><li>Service</li>
+        </ul>
+
+        <!-- Quality policy (click to open) -->
+        <details class="policy reveal">
+          <summary>Read the quality policy</summary>
+          <p>
+            We Commit to the highest standards of education, value our stakeholders, Strive for
+            continual improvement of our products and services, and Uphold the University's tenets
+            of Truth, Excellence, and Service to produce globally competitive and morally upright individuals.
+          </p>
+        </details>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         5. CHAPTER 03 — GROWTH (numbers + recognitions)
+         Dusk scene: 12 fireflies for 12 campuses
+         ========================================================= -->
+    <section class="chapter chapter--growth scene" id="growth">
+
+      <div class="layer moon" data-speed="0.5"></div>
+
+      <svg class="layer" data-speed="0.35" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#2A5644" d="M0 640 C200 600 420 620 640 650 C860 680 1080 600 1280 600 C1360 600 1410 610 1440 616 L1440 900 L0 900 Z"/>
+      </svg>
+      <svg class="layer" data-speed="0.15" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#33684C" d="M0 760 C240 720 520 740 780 740 C1020 740 1240 700 1440 720 L1440 900 L0 900 Z"/>
+      </svg>
+      <svg class="layer" data-speed="0" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path fill="#3F7D4A" d="M0 850 C320 820 700 840 1000 838 C1200 836 1340 826 1440 830 L1440 900 L0 900 Z"/>
+      </svg>
+
+      <!-- Fireflies (positions set in CSS) -->
+      <div class="fireflies" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <div class="chapter__content container">
+        <p class="chapter__label reveal"><span>03</span> Growth</p>
+        <h2 class="chapter__title reveal">A university that keeps growing</h2>
+        <p class="chapter__text reveal">
+          CvSU is the Department of Agriculture's National Center for Research and Development
+          for Coffee and Urban Agriculture. It also hosts the Southern Tagalog Agriculture Research
+          and Development Consortium, the Affiliated Renewable Energy Center and the Regional ICT
+          Center for Region IV-A.
+        </p>
+
+        <!-- Stats: the number in data-count animates from 0 -->
+        <div class="stats reveal">
+          <div class="stat"><b data-count="12">12</b><span>campuses across Cavite</span></div>
+          <div class="stat"><b data-count="100" data-prefix="~">~100</b><span>undergraduate and graduate programs</span></div>
+          <div class="stat"><b data-count="25000" data-suffix="+">25,000+</b><span>students</span></div>
+          <div class="stat"><b data-count="1200" data-suffix="+">1,200+</b><span>faculty and staff</span></div>
+          <div class="stat"><b data-count="70" data-suffix=" ha">70 ha</b><span>main campus in Indang</span></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         6. COLLEGES (12 colleges)
+         ========================================================= -->
+    <section class="section section--colleges" id="colleges">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Academics</p>
+          <h2 class="section__title">Twelve colleges, one Kabsu</h2>
+          <p class="section__text">
+            Programs from agriculture and engineering to medicine and tourism, offered at the main campus in Indang.
+          </p>
+        </div>
+
+        <!-- College cards (copy one <a> block to add more) -->
+        <div class="college-grid">
+          <a class="college reveal" href="https://www.facebook.com/cafenrsc/?_rdc=1&_rdr#" target="_blank" rel="noopener">
+            <b>
+              CAFENR
+            </b>
+            <span>
+              College of Agriculture, Food, Environment and Natural Resources
+            </span>
+          </a>
+          <a class="college reveal" href="https://www.facebook.com/CvSUCAS?_rdc=1&_rdr#" target="_blank" rel="noopener">
+            <b>
+              CAS
+            </b>
+            <span>
+              College of Arts and Sciences
+            </span>
+          </a>
+          <a class="college reveal" href="https://web.facebook.com/ccjstudentcouncil" target="_blank" rel="noopener">
+            <b>
+              CCJ
+            </b>
+            <span>
+              College of Criminal Justice
+            </span>
+          </a>
+          <a class="college reveal" href="https://web.facebook.com/CEdSCCvSUMainCampus" target="_blank" rel="noopener">
+            <b>
+              CED
+            </b>
+            <span>
+              College of Education
+            </span></a>
+          <a class="college reveal" href="https://www.facebook.com/CEMDSKnights?_rdc=1&_rdr#" target="_blank" rel="noopener">
+            <b>
+              CEMDS
+            </b>
+            <span>
+              College of Economics, Management and Development Studies
+            </span>
+          </a>
+          <a class="college reveal" href="https://www.facebook.com/ceitsc.cvsumain?_rdc=1&_rdr#" target="_blank" rel="noopener">
+            <b>
+              CEIT
+            </b>
+            <span>
+              College of Engineering and Information Technology
+            </span>
+          </a>
+          <a class="college reveal" href="https://www.facebook.com/CvSUCONSC?_rdc=1&_rdr#" target="_blank" rel="noopener">
+            <b>
+              CON
+          </b>
+          <span>
+            College of Nursing
+          </span>
+        </a>
+          <a class="college reveal" href="https://web.facebook.com/CspearSC" target="_blank" rel="noopener">
+            <b>
+              CSPEAR
+            </b>
+            <span>
+              College of Sports, Physical Education and Recreation
+            </span>
+          </a>
+          <a class="college reveal" href="https://cvsu.edu.ph/" target="_blank" rel="noopener">
+            <b>
+              CVMBS
+            </b>
+            <span>
+              College of Veterinary Medicine and Biomedical Sciences
+            </span>
+          </a>
+          <a class="college reveal" href="https://cvsu.edu.ph/" target="_blank" rel="noopener">
+            <b>
+              COM
+            </b>
+            <span>
+              College of Medicine
+            </span>
+          </a>
+          <a class="college reveal" href="https://www.facebook.com/cvsu.cthm.sc" target="_blank" rel="noopener">
+            <b>
+              CTHM
+            </b>
+            <span>
+              College of Tourism and Hospitality Management
+            </span>
+          </a>
+          <a class="college reveal" href="https://cvsu.edu.ph/" target="_blank" rel="noopener">
+            <b>
+              CAPS
+            </b>
+            <span>
+              College of Advance and Professional Studies
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         7. CAMPUSES (horizontal slider)
+         Photos load from cvsu.edu.ph. If a photo can't load, the card
+         shows an illustrated placeholder instead (see script.js).
+         ========================================================= -->
+    <section class="section section--campuses" id="campuses">
+      <div class="container">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="kicker">Campuses</p>
+            <h2 class="section__title">Kabsu across the province</h2>
+          </div>
+          <!-- Slider arrows -->
+          <div class="slider-btns">
+            <button class="round-btn" id="campusPrev" aria-label="Previous campuses">&#8592;</button>
+            <button class="round-btn" id="campusNext" aria-label="Next campuses">&#8594;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="campus-track" id="campusTrack">
+        <!-- Main campus -->
+        <article class="campus campus--main">
+          <div class="campus__img"><span>I</span>
+            <img src="images/CvSU-Front-09-2023-scaled.jpg" alt="Don Severino delas Alas Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Main campus</p><h3>Don Severino delas Alas Campus</h3><small>Indang</small></div>
+        </article>
+
+        <!-- Branch campuses -->
+        <article class="campus">
+          <div class="campus__img"><span>B</span>
+            <img src="images/Bacoor-Campus-scaled.jpg" alt="Bacoor Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Bacoor City Campus</h3><small>Bacoor City</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>C</span>
+            <img src="images/Carmona-Campus-scaled.jpg" alt="Carmona Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Carmona Campus</h3><small>Carmona</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>C</span>
+            <img src="images/Cavite-City-Campus-scaled.jpg" alt="Cavite City Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Cavite City Campus</h3><small>Cavite City</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>G</span>
+            <img src="images/General-Trias-City-Campus-scaled.jpg" alt="General Trias City Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>General Trias City Campus</h3><small>General Trias</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>I</span>
+            <img src="images/Imus-Campus-scaled.jpg" alt="Imus Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Imus Campus</h3><small>Imus City</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>M</span>
+            <img src="images/Maragondon-Campus-scaled.jpg" alt="Maragondon Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Maragondon Campus</h3><small>Maragondon</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>N</span>
+            <img src="images/Naic-Campus-scaled.jpg" alt="Naic Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Naic Campus</h3><small>Naic</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>R</span>
+            <img src="images/CCAT-Campus-scaled.jpg" alt="Rosario Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Rosario Campus (CCAT)</h3><small>Rosario</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>S</span>
+            <img src="images/Silang-Campus-scaled.jpg" alt="Silang Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Silang Campus</h3><small>Silang</small>
+          </div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>T</span>
+            <img src="images/Tanza-Campus-scaled.jpg" alt="Tanza Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Tanza Campus</h3><small>Tanza</small></div>
+        </article>
+        <article class="campus">
+          <div class="campus__img"><span>T</span>
+            <img src="images/Trece-Martires-City-Campus-scaled.jpg" alt="Trece Martires City Campus" loading="lazy">
+          </div>
+          <div class="campus__body"><p>Branch campus</p><h3>Trece Martires City Campus</h3><small>Trece Martires City</small></div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         8. VIRTUAL TOUR — ADVENTURA 360°
+         ========================================================= -->
+    <section class="section section--tour" id="tour">
+      <div class="container tour">
+        <div class="tour__text reveal">
+          <p class="kicker">Virtual tour</p>
+          <h2 class="section__title">Witness the Campus</h2>
+          <p class="section__text">
+            an interactive campus map of the Don Severino delas Alas Campus, Explore buildings and landmarks before you visit.
+          </p>
+          <a href="CvSU Campus Atlas.html" class="btn btn--sun" target="_blank" rel="noopener">
+            Launch Adventura 360&deg; <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+
+        <!-- Panorama window: the landscape strip slides sideways forever -->
+        <div class="pano reveal" aria-hidden="true">
+          <div class="pano__track">
+            <svg class="pano__strip" viewBox="0 0 1600 400" preserveAspectRatio="none">
+              <g id="panoArt">
+              <path fill="#CFE7B8" d="M0 230 C200 190 400 210 600 200 C800 190 1000 170 1200 200 C1400 230 1500 220 1600 230 L1600 400 L0 400 Z"/>
+              <path fill="#8CC865" d="M0 290 C260 260 520 280 800 270 C1080 260 1340 280 1600 290 L1600 400 L0 400 Z"/>
+              <g fill="#3F7D4A">
+                <rect x="220" y="210" width="120" height="60"/><polygon points="210,212 280,184 350,212"/>
+                <rect x="760" y="200" width="70" height="70"/><rect x="840" y="220" width="90" height="50"/>
+                <rect x="1240" y="216" width="140" height="56"/><polygon points="1230,218 1310,192 1390,218"/>
+              </g>
+              <g fill="#2F5E45">
+                <circle cx="120" cy="250" r="30"/><circle cx="520" cy="246" r="34"/><circle cx="1060" cy="244" r="32"/><circle cx="1500" cy="252" r="28"/>
+              </g>
+              <path fill="#5FA85A" d="M0 340 C400 320 800 335 1200 330 C1400 328 1500 334 1600 340 L1600 400 L0 400 Z"/>
+              </g>
+            </svg>
+            <!-- Second copy so the loop is seamless -->
+            <svg class="pano__strip" viewBox="0 0 1600 400" preserveAspectRatio="none">
+              <use href="#panoArt"/>
+            </svg>
+          </div>
+          <!-- Hotspot pins -->
+          <span class="pin" style="left:22%; top:44%"></span>
+          <span class="pin" style="left:58%; top:40%"></span>
+          <span class="pin" style="left:80%; top:48%"></span>
+          <span class="pano__badge">360&deg;</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         9. NEWS AND ANNOUNCEMENTS
+         ========================================================= -->
+    <section class="section section--news" id="news">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="kicker">Latest</p>
+          <h2 class="section__title">News from Kabsu</h2>
+        </div>
+
+        <div class="news">
+          <!-- News cards -->
+          <div class="news__list">
+            <article class="news-card reveal">
+              <p class="tag">Licensure · Nov 2026</p>
+              <h3>CvSU posts 97.78% in the Agricultural and Biosystems Engineers licensure exam</h3>
+              <a href="https://cvsu.edu.ph/" class="link-line" target="_blank" rel="noopener">Read more</a>
+            </article>
+            <article class="news-card reveal">
+              <p class="tag">Licensure · Nov 2026</p>
+              <h3>100% passing rate in the Midwives Licensure Examination</h3>
+              <a href="https://cvsu.edu.ph/" class="link-line" target="_blank" rel="noopener">Read more</a>
+            </article>
+            <article class="news-card reveal">
+              <p class="tag">Research · 2026</p>
+              <h3>STAARRDEC earns first runner-up in the 2026 UGNAY Award among 15 regional consortia</h3>
+              <a href="https://cvsu.edu.ph/" class="link-line" target="_blank" rel="noopener">Read more</a>
+            </article>
+            <article class="news-card reveal">
+              <p class="tag">Licensure · Sep 2026</p>
+              <h3>CvSU produces new Licensed Professional Teachers</h3>
+              <a href="https://cvsu.edu.ph/" class="link-line" target="_blank" rel="noopener">Read more</a>
+            </article>
+          </div>
+
+          <!-- Announcements sidebar -->
+          <aside class="announce reveal">
+            <h3>Announcements</h3>
+            <div class="announce__item">
+              <p class="tag">Board of Regents</p>
+              <p><b>Call for nominations (extended):</b> two private sector representatives to the CvSU Board of Regents.</p>
+            </div>
+            <div class="announce__item">
+              <p class="tag">Conference</p>
+              <p><b>4th International Conference on WELA 2026:</b> final call for abstracts on women's empowerment and leadership in agriculture, aquatic and natural resources.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =========================================================
+         10. ADMISSION CALL-TO-ACTION BAND
+         ========================================================= -->
+    <section class="cta" id="admission">
+      <div class="container cta__inner reveal">
+        <div>
+          <p class="kicker kicker--dark">Admission</p>
+          <h2 class="cta__title">Become a Kabsuhenyo</h2>
+          <p class="cta__text">Application schedules, course offerings and admission FAQs are posted on the official CvSU website.</p>
+        </div>
+        <div class="cta__actions">
+          <a href="https://cvsu.edu.ph/" class="btn btn--dark" target="_blank" rel="noopener">Admission details</a>
+          <a href="https://cvsu.edu.ph/" class="btn btn--outline-dark" target="_blank" rel="noopener">Course offerings</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =========================================================
+       11. FOOTER
+       ========================================================= -->
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="nav__seal nav__seal--light">CvSU</span>
+        <p class="footer__motto">Truth · Integrity · Excellence · Service</p>
+        <p>Don Severino delas Alas Campus<br>Indang, Cavite, Philippines 4122</p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <a href="#heritage">History</a>
+        <a href="#purpose">Vision and mission</a>
+        <a href="#colleges">Colleges</a>
+        <a href="#campuses">Campuses</a>
+      </div>
+
+      <div>
+        <h4>Students</h4>
+        <a href="https://cvsu.edu.ph/" target="_blank" rel="noopener">Student portal</a>
+        <a href="https://cvsu.edu.ph/" target="_blank" rel="noopener">e-Learning</a>
+        <a href="https://cvsu.edu.ph/" target="_blank" rel="noopener">Library</a>
+        <a href="https://adventura360.kabsu.me/" target="_blank" rel="noopener">Adventura 360&deg;</a>
+      </div>
+
+      <div>
+        <h4>Follow</h4>
+        <a href="https://www.facebook.com/CaviteStateU" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.youtube.com/channel/UC6p5srphejusQzaulrxmtow" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://cvsu.edu.ph/" target="_blank" rel="noopener">cvsu.edu.ph</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> Cavite State University</p>
+    </div>
+  </footer>
+
+
+  <!-- Main script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
