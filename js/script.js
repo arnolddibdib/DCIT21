@@ -1,7 +1,7 @@
-/* ==========================================================================
-   CAVITE STATE UNIVERSITY — SCRIPT
-   Small, independent features. Each block can be removed on its own.
-   ========================================================================== */
+/*
+CAVITE STATE UNIVERSITY — SCRIPT
+Small, independent features. Each block can be removed on its own.
+*/
 
 // Tell the CSS that JavaScript is running (enables the reveal animations)
 document.documentElement.classList.add("js");
@@ -10,9 +10,9 @@ document.documentElement.classList.add("js");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 
-/* --------------------------------------------------------------------------
-   1. NAVBAR: solid background after scrolling a little
-   -------------------------------------------------------------------------- */
+/*
+1. NAVBAR: solid background after scrolling a little
+*/
 const nav = document.getElementById("nav");
 
 function updateNav() {
@@ -22,9 +22,9 @@ updateNav();
 window.addEventListener("scroll", updateNav, { passive: true });
 
 
-/* --------------------------------------------------------------------------
-   2. MOBILE MENU: open / close with the hamburger button
-   -------------------------------------------------------------------------- */
+/*
+2. MOBILE MENU: open / close with the hamburger button
+*/
 const navToggle = document.getElementById("navToggle");
 const navMenu = document.getElementById("navMenu");
 
@@ -45,11 +45,11 @@ navMenu.querySelectorAll("a").forEach((link) => {
 });
 
 
-/* --------------------------------------------------------------------------
-   3. SCROLL PARALLAX
-   Every .layer with data-speed moves slower than the page as its scene
-   scrolls away. Bigger number = farther away = moves less with the page.
-   -------------------------------------------------------------------------- */
+/*
+3. SCROLL PARALLAX
+Every .layer with data-speed moves slower than the page as its scene
+scrolls away. Bigger number = farther away = moves less with the page.
+*/
 const scenes = document.querySelectorAll(".scene");
 
 function updateParallax() {
@@ -71,10 +71,10 @@ if (!reduceMotion) {
 }
 
 
-/* --------------------------------------------------------------------------
-   4. MOUSE PARALLAX (hero only)
-   Layers with data-depth follow the mouse a little.
-   -------------------------------------------------------------------------- */
+/*
+4. MOUSE PARALLAX (hero only)
+Layers with data-depth follow the mouse a little.
+*/
 const hero = document.getElementById("home");
 const heroLayers = hero.querySelectorAll(".layer[data-depth]");
 
@@ -93,10 +93,10 @@ if (!reduceMotion) {
 }
 
 
-/* --------------------------------------------------------------------------
-   5. REVEAL ON SCROLL
-   Adds .is-visible to each .reveal element when it enters the screen.
-   -------------------------------------------------------------------------- */
+/*
+5. REVEAL ON SCROLL
+Adds .is-visible to each .reveal element when it enters the screen.
+*/
 const revealItems = document.querySelectorAll(".reveal");
 
 const revealObserver = new IntersectionObserver((entries) => {
@@ -115,10 +115,10 @@ revealItems.forEach((item, i) => {
 });
 
 
-/* --------------------------------------------------------------------------
-   6. NUMBER COUNTERS (Growth chapter)
-   Counts from 0 to data-count when the stats appear.
-   -------------------------------------------------------------------------- */
+/*
+6. NUMBER COUNTERS (Growth chapter)
+Counts from 0 to data-count when the stats appear.
+*/
 function countUp(el) {
   const target = parseInt(el.dataset.count, 10);
   const prefix = el.dataset.prefix || "";
@@ -147,9 +147,9 @@ const counterObserver = new IntersectionObserver((entries) => {
 document.querySelectorAll("[data-count]").forEach((el) => counterObserver.observe(el));
 
 
-/* --------------------------------------------------------------------------
-   7. CAMPUS SLIDER: arrow buttons
-   -------------------------------------------------------------------------- */
+/*
+7. CAMPUS SLIDER: arrow buttons
+*/
 const track = document.getElementById("campusTrack");
 
 document.getElementById("campusNext").addEventListener("click", () => {
@@ -160,18 +160,17 @@ document.getElementById("campusPrev").addEventListener("click", () => {
 });
 
 
-/* --------------------------------------------------------------------------
-   8. CAMPUS PHOTOS: hide a photo that fails to load
-   The illustrated placeholder behind it then shows instead.
-   -------------------------------------------------------------------------- */
+/*
+8. CAMPUS PHOTOS
+*/
 document.querySelectorAll(".campus__img img").forEach((img) => {
   img.addEventListener("error", () => img.remove());
 });
 
 
-/* --------------------------------------------------------------------------
-   9. ACTIVE MENU LINK: underline the section you are viewing
-   -------------------------------------------------------------------------- */
+/*
+9. ACTIVE MENU LINK: underline the section you are viewing
+*/
 const navLinks = document.querySelectorAll(".nav__link");
 
 const sectionObserver = new IntersectionObserver((entries) => {
@@ -186,7 +185,7 @@ const sectionObserver = new IntersectionObserver((entries) => {
 document.querySelectorAll("main section[id]").forEach((section) => sectionObserver.observe(section));
 
 
-/* --------------------------------------------------------------------------
-   10. FOOTER YEAR
-   -------------------------------------------------------------------------- */
+/*
+10. FOOTER YEAR
+*/
 document.getElementById("year").textContent = new Date().getFullYear();

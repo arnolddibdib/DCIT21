@@ -1,29 +1,27 @@
-/* ==========================================================================
-   CAVITE STATE UNIVERSITY — STYLESHEET
-   Layout idea: full-screen illustrated "scenes" (hero + 3 chapters) with
-   parallax layers, followed by calm content sections on a pale green page.
-   ========================================================================== */
-
-
-/* ==========================================================================
-   1. COLOR AND FONT TOKENS
-   Change a color here and it updates everywhere.
-   ========================================================================== */
+/*1.
+ COLOR AND FONT TOKENS Change a color here and it updates everywhere.
+ */
 :root {
-  /* Light greens (main color) */
+  /*
+   Light greens (main color)
+  */
   --green-50:  #F4FAEA;   /* page background */
   --green-100: #E3F2CC;
   --green-300: #B5DD8B;   /* light green */
   --green-500: #7CBF5A;
   --green-700: #3F7D4A;
 
-  /* Yellows (accent color) */
+  /*
+   Yellows (accent color)
+  */
   --sun-100: #FFF6CF;
   --sun-300: #FBE08A;
   --sun-400: #F8D74F;     /* main yellow */
   --sun-600: #E3B023;
 
-  /* Pine green (third color that ties green and yellow together) */
+  /*
+   Pine green (third color that ties green and yellow together)
+  */
   --pine:      #1D3F33;   /* headings, dark sections */
   --pine-soft: #4C6B5D;   /* body text */
 
@@ -43,9 +41,9 @@
 }
 
 
-/* ==========================================================================
-   2. BASE / RESET
-   ========================================================================== */
+/*
+2. BASE / RESET
+*/
 *,
 *::before,
 *::after { box-sizing: border-box; }
@@ -80,7 +78,9 @@ p { margin: 0; }
   border-radius: 6px;
 }
 
-/* Centered page width */
+/* 
+Centered page width
+ */
 .container {
   width: 100%;
   max-width: 1200px;
@@ -90,9 +90,9 @@ p { margin: 0; }
 }
 
 
-/* ==========================================================================
-   3. BUTTONS AND LINKS
-   ========================================================================== */
+/*
+3. BUTTONS AND LINKS
+*/
 .btn {
   display: inline-flex;
   align-items: center;
@@ -145,9 +145,9 @@ p { margin: 0; }
 }
 
 
-/* ==========================================================================
-   4. NAVIGATION BAR
-   ========================================================================== */
+/*
+4. NAVIGATION BAR
+*/
 .nav {
   position: fixed;
   inset: 0 0 auto 0;
@@ -250,10 +250,10 @@ p { margin: 0; }
 .nav__toggle.is-open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
 
-/* ==========================================================================
-   5. SCENES (shared by hero and chapters)
-   A scene is a full-screen section with stacked illustration layers.
-   ========================================================================== */
+/*5.
+  SCENES (shared by hero and chapters)
+  A scene is a full-screen section with stacked illustration layers.
+*/
 .scene {
   position: relative;
   min-height: 100vh;
@@ -324,9 +324,9 @@ p { margin: 0; }
 }
 
 
-/* ==========================================================================
-   6. HERO
-   ========================================================================== */
+/*
+6. HERO
+*/
 .hero {
   background: linear-gradient(180deg, #E6F4D2 0%, var(--sun-100) 55%, var(--sun-300) 100%);
 }
@@ -411,9 +411,9 @@ p { margin: 0; }
 }
 
 
-/* ==========================================================================
-   7. CHAPTERS (Heritage, Purpose, Growth)
-   ========================================================================== */
+/*
+7. CHAPTERS (Heritage, Purpose, Growth)
+*/
 .chapter__content {
   position: relative;
   z-index: 2;
@@ -645,9 +645,9 @@ p { margin: 0; }
 .stat span { font-size: 13px; color: var(--green-100); }
 
 
-/* ==========================================================================
-   8. GENERAL SECTIONS
-   ========================================================================== */
+/*
+8. GENERAL SECTIONS
+*/
 .section { padding-block: clamp(72px, 10vw, 128px); }
 
 .section__head { max-width: 640px; margin-bottom: 44px; }
@@ -671,9 +671,9 @@ p { margin: 0; }
 .section__text { margin-top: 16px; font-size: 17px; }
 
 
-/* ==========================================================================
-   9. COLLEGES GRID
-   ========================================================================== */
+/*
+9. COLLEGES GRID
+*/
 .college-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -721,9 +721,9 @@ p { margin: 0; }
 .college span { font-size: 14px; font-weight: 600; line-height: 1.4; color: var(--pine); }
 
 
-/* ==========================================================================
-   10. CAMPUSES SLIDER
-   ========================================================================== */
+/*
+10. CAMPUSES SLIDER
+*/
 .section--campuses { background: var(--green-100); }
 
 .slider-btns { display: flex; gap: 10px; }
@@ -819,9 +819,9 @@ p { margin: 0; }
 .campus__body small { font-size: 14px; }
 
 
-/* ==========================================================================
-   11. VIRTUAL TOUR (Adventura 360°)
-   ========================================================================== */
+/*
+TOUR
+   */
 .tour {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
@@ -889,9 +889,9 @@ p { margin: 0; }
 }
 
 
-/* ==========================================================================
-   12. NEWS AND ANNOUNCEMENTS
-   ========================================================================== */
+/*
+12. NEWS AND ANNOUNCEMENTS
+*/
 .section--news { padding-top: 0; }
 
 .news {
@@ -939,9 +939,9 @@ p { margin: 0; }
 .announce b { color: var(--white); }
 
 
-/* ==========================================================================
-   13. ADMISSION BAND
-   ========================================================================== */
+/*
+13. ADMISSION BAND
+*/
 .cta {
   background: var(--sun-400);
   padding-block: clamp(56px, 8vw, 96px);
@@ -965,9 +965,9 @@ p { margin: 0; }
 .cta__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 
-/* ==========================================================================
-   14. FOOTER
-   ========================================================================== */
+/*
+14. FOOTER
+*/
 .footer {
   background: var(--pine);
   color: var(--green-100);
@@ -1004,11 +1004,11 @@ p { margin: 0; }
 }
 
 
-/* ==========================================================================
-   15. SCROLL REVEAL ANIMATION
-   script.js adds .is-visible when an element enters the screen.
-   The hidden start state only applies when JavaScript is running (.js).
-   ========================================================================== */
+/*
+15. SCROLL REVEAL ANIMATION
+script.js adds .is-visible when an element enters the screen.
+The hidden start state only applies when JavaScript is running (.js).
+*/
 .js .reveal {
   opacity: 0;
   transform: translateY(40px);
@@ -1017,9 +1017,9 @@ p { margin: 0; }
 .js .reveal.is-visible { opacity: 1; transform: none; }
 
 
-/* ==========================================================================
-   16. RESPONSIVE (tablet and phone)
-   ========================================================================== */
+/*
+16. RESPONSIVE (tablet and phone)
+*/
 @media (max-width: 1000px) {
   .college-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .stats        { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -1069,9 +1069,9 @@ p { margin: 0; }
 }
 
 
-/* ==========================================================================
-   17. REDUCED MOTION (for people who turn off animations)
-   ========================================================================== */
+/*
+17. REDUCED MOTION (for people who turn off animations)
+*/
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
